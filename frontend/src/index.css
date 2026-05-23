@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #fbfaf6;
+  color: #1d2b2b;
+  -webkit-font-smoothing: antialiased;
+}
+.dark body { background: #0d1717; color: #e8f1ee; }
+
+.card { @apply bg-white dark:bg-[#142020] rounded-3xl shadow-soft p-5; }
+.btn-primary { @apply rounded-2xl bg-gradient-to-r from-mint-400 to-aqua-400 text-white font-medium px-5 py-2.5 shadow-soft hover:opacity-95 transition; }
+.btn-ghost { @apply rounded-2xl px-4 py-2 text-gray-600 dark:text-gray-300 hover:bg-mint-50 dark:hover:bg-[#1a2a2a] transition; }
+.input { @apply w-full rounded-2xl border border-gray-200 dark:border-[#243333] bg-white dark:bg-[#0f1818] px-4 py-2.5 outline-none focus:border-mint-400 focus:ring-2 focus:ring-mint-100 dark:focus:ring-[#1f3a3a] transition; }
+.label { @apply block text-sm font-medium text-gray-600 dark:text-gray-300 mb-1; }
+.badge { @apply inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-mint-50 text-mint-700 dark:bg-[#1a2a2a] dark:text-mint-300; }
+.skeleton { @apply animate-pulse bg-gray-100 dark:bg-[#1a2424] rounded-2xl; }
